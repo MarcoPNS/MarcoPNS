@@ -3,12 +3,12 @@
 ## This is my space for ideas!
 
 <a href="https://camefrom.space">
-<img align="left" src="https://camefrom.space/camefromspace-comet-animated.svg" width="125">
+<img align="left" src="https://camefrom.space/comet.svg" width="125">
 </a>
 
-Hello! I’m Marco Sadowski and camefrom.space is my brand where I publish all my projects. I’m a Software Developer from Germany. 
+Marco Sadowski — software developer from Germany building things for the web, desktop and games.
 
-I started programming in 2011: Without studying and training, simply with the motivation to create my own game. Since then, my goal is to create cool digital stuff. I have already gained a lot of experience in PHP, JS (including node.js), and in the .NET Framework (C# and vb.net).
+Everything I build in my spare time ends up here.
 </br>
 </br>
 </br>
